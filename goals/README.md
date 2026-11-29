@@ -6,6 +6,9 @@ and seven specified-word prompts. [Spelling foundation and learning evidence](sp
 The first typing brief covers home positions, one reach, and measuring
 a copied line. [Touch typing on US QWERTY and measuring a copied line](touch-typing-foundation-and-measurement.md)
 
+The [Vim reference states and editing fundamentals](vim-reference-states-and-editing.md)
+pilot covers mode recovery, composed deletion, scrolling and linewise selection.
+
 ## What a useful goal contains
 
 A goal should explain the concrete problem, why it matters, the intended result,
