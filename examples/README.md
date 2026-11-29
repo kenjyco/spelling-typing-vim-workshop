@@ -19,7 +19,13 @@ while the listener has the answers covered.
 The [full scope](../.context/CURRICULUM-SCOPE.md) still calls for 25 spelling
 groups, 375 source occurrences and 374 distinct written forms, with reviewed
 skill information, useful additions for every group, explanations and practice.
-Typing and Vim each have a separate foundation ahead.
+
+## Physical typing and measurement
+
+Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
+Then replay its fictional copies of `fj jf` on paper before opening the
+[measurement answer key](typing-answer-key.md). Spelling, typing and Vim
+can each be approached independently.
 
 ## Authoring guidance
 
