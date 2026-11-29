@@ -27,6 +27,16 @@ Then replay its fictional copies of `fj jf` on paper before opening the
 [measurement answer key](typing-answer-key.md). Spelling, typing and Vim
 can each be approached independently.
 
+## Editing in real Vim
+
+Use the [practice-copy setup](vim-reference.md#set-up-a-practice-copy) for
+four independently replayable examples.
+
+1. [Insert a missing letter, undo, redo, then save or discard](vim-reference.md#insert-a-missing-letter-and-choose-what-to-keep).
+2. [Delete a word and check which spaces survive](vim-reference.md#delete-a-word-and-its-separator).
+3. [Scroll a five-row list and follow the cursor](vim-reference.md#scroll-a-list-while-keeping-your-place).
+4. [Inspect a live linewise selection, then cancel or delete it](vim-reference.md#select-two-complete-lines-and-remove-them).
+
 ## Authoring guidance
 
 Start with correct minimal examples, definitions, contrasts, concise explanations,
