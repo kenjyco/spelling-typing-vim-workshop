@@ -1,0 +1,52 @@
+# Foundation examples
+
+## First spelling pilot
+
+Version 1 contains four worked contrasts and seven specified-word prompts for
+owner review. To try the examples with a second reader, start with the script
+while the listener has the answers covered.
+
+1. Read each line of the [spoken prompts](spoken-prompts.md) aloud. Save the
+   spelling first, then ask what the word means in its sentence. Check the
+   two homophones separately. A meaning question asked before spelling is a cue.
+2. Open the [worked contrasts and answer key](spelling-contrasts.md). Try each
+   decision with both examples. Use the first cue on a fictional mismatch
+   before showing the worked spelling.
+3. Follow the [fictional attempts](spelling-attempts.md). Find the first
+   submission or draft, then identify which later responses followed a hint,
+   a visible model or a fresh prompt.
+
+The [full scope](../.context/CURRICULUM-SCOPE.md) still calls for 25 spelling
+groups, 375 source occurrences and 374 distinct written forms, with reviewed
+skill information, useful additions for every group, explanations and practice.
+Typing and Vim each have a separate foundation ahead.
+
+## Authoring guidance
+
+Start with correct minimal examples, definitions, contrasts, concise explanations,
+prerequisite relationships, and short parent bridges. Review them before arranging
+the complete teaching sequence or building activities. A list of answers alone
+does not establish the foundation.
+
+## Represent what each path needs
+
+| Path | Information needed to review a reference example |
+|---|---|
+| Spelling | Written target and meaning; specific feature; correct worked example or contrast; required context; answer policy; explanation and limits; intended spoken prompt; useful parent bridge. |
+| Typing | Introduced keys and controls; intended fingers or reaches; visible target or task; first/final agreement policy; relevant entry and timing scenarios; explicit rate convention if a rate is proposed. |
+| Vim | Initial buffer, cursor, mode, and relevant settings; reference action sequence; expected buffer/cursor/mode; outcome or technique objective; recovery and boundary cases. |
+
+Use readable, portable records. Separate original source membership from new
+examples and instructional classifications. Check new words, explanations,
+pronunciations, and contexts; do not automatically extend a pattern by appearance.
+One example may support several concepts, and a source page may need several
+contrasts. Do not impose a universal schema prematurely.
+
+Reference sequences demonstrate correct behavior. A learner may use other valid
+methods when an activity targets an outcome. Copying or editing an existing word
+is exposure, not independent spelling recall. Fictional attempt examples used
+to check a feedback contract must be clearly labeled as synthetic.
+
+Keep private observations and source files out of this directory. Add only
+verification necessary to establish content correctness or actual behavior;
+do not add a server or test framework just to hold the first examples.
