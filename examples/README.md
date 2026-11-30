@@ -64,6 +64,10 @@ Listen for the vowels in *book* and *boot*, then find other spellings of those s
 
 Compare the two vowels in *above*, then listen to what changes when different speakers say *family*. [Reader’s prompts](weak-vowels-prompts.md) · [Worked examples and key](weak-vowels-comparisons.md#practice-key)
 
+## Listen past the stressed vowel
+
+Listen to the ends of *action*, *question* and *vision*. Compare the sounds with the letters that carry them. [Reader’s prompts](quiet-endings-prompts.md) · [Worked comparisons and key](quiet-endings-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
