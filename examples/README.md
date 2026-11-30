@@ -36,6 +36,10 @@ Listen for the sounds before the vowel in the [reader’s prompts](cluster-promp
 
 Try the [spoken lines](consonant-spellings-prompts.md), then compare the middle of *father* and *athlete* or the endings of *catch* and *much* in the [worked comparisons and key](consonant-spellings-comparisons.md).
 
+## Different spellings for the same vowel sound
+
+Read a few [spoken prompts](vowel-teams-prompts.md). Use the [vowel-team comparisons and key](vowel-teams-comparisons.md) to explore what *clean* and *teeth* share and why *bread* sounds different.
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
