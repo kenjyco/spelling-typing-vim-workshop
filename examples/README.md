@@ -56,6 +56,10 @@ Compare *table*, *little* and *pickle* to hear a quiet final syllable and inspec
 
 Trace the consonants in *monster*, *address* and *explode*, then check what each letter contributes. [Reader’s prompts](middle-consonants-prompts.md) · [Worked examples and key](middle-consonants-comparisons.md#practice-key)
 
+## Which vowel do you hear in oo?
+
+Listen for the vowels in *book* and *boot*, then find other spellings of those sounds. [Reader’s prompts](two-oo-sounds-prompts.md) · [Worked examples and key](two-oo-sounds-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
