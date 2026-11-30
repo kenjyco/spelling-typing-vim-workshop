@@ -60,6 +60,10 @@ Trace the consonants in *monster*, *address* and *explode*, then check what each
 
 Listen for the vowels in *book* and *boot*, then find other spellings of those sounds. [Reader’s prompts](two-oo-sounds-prompts.md) · [Worked examples and key](two-oo-sounds-comparisons.md#practice-key)
 
+## Which beat has the schwa?
+
+Compare the two vowels in *above*, then listen to what changes when different speakers say *family*. [Reader’s prompts](weak-vowels-prompts.md) · [Worked examples and key](weak-vowels-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
