@@ -20,6 +20,10 @@ The [full scope](../.context/CURRICULUM-SCOPE.md) still calls for 25 spelling
 groups, 375 source occurrences and 374 distinct written forms, with reviewed
 skill information, useful additions for every group, explanations and practice.
 
+## Regular plurals
+
+Use the [reader’s prompts](plural-prompts.md) with the writing covered. Then open the [worked plural comparisons and answer key](plural-decisions.md) to check the singular, explain the ending and choose a word to revisit.
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
