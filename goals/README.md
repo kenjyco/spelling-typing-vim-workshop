@@ -1,7 +1,9 @@
 # Bounded goals
 
-The owner accepted the first spelling brief and authorized its four contrasts
-and seven specified-word prompts. [Spelling foundation and learning evidence](spelling-foundation-and-learning-evidence.md)
+The first spelling brief covers four contrasts and seven
+specified-word prompts. [Spelling foundation and learning evidence](spelling-foundation-and-learning-evidence.md)
+
+The expansion goal defines coverage for every supplied spelling group and its additions. [Complete spelling coverage and expansion](complete-spelling-coverage.md)
 
 The first typing brief covers home positions, one reach, and measuring
 a copied line. [Touch typing on US QWERTY and measuring a copied line](touch-typing-foundation-and-measurement.md)
