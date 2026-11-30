@@ -84,6 +84,10 @@ Compare what happens to the final letters of a base when the ending changes. [Re
 
 Trace the base in *beautiful*, *finally* and *daily*, then use the sentence to explain what the ending contributes. [Reader’s prompts](describing-with-suffixes-prompts.md) · [Worked comparisons and key](describing-with-suffixes-comparisons.md#practice-key)
 
+## One base can take different endings
+
+Try two endings on *child* and look at the letters that stay when *move* and *pay* take *ment*. [Reader’s prompts](building-related-meanings-prompts.md) · [Worked comparisons and key](building-related-meanings-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
