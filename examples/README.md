@@ -24,6 +24,10 @@ skill information, useful additions for every group, explanations and practice.
 
 Use the [reader’s prompts](plural-prompts.md) with the writing covered. Then open the [worked plural comparisons and answer key](plural-decisions.md) to check the singular, explain the ending and choose a word to revisit.
 
+## Short vowels in two-syllable words
+
+Use the [spoken lines](vowel-prompts.md) with blank paper. After saving the spelling, compare the strong and quiet beats in the [worked examples and untimed practice key](vowel-comparisons.md).
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
