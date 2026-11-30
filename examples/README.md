@@ -72,6 +72,10 @@ Listen to the ends of *action*, *question* and *vision*. Compare the sounds with
 
 Use a whole sentence to decide between words that sound alike. [Reader’s prompts](meaning-in-context-prompts.md) · [Worked comparisons and key](meaning-in-context-comparisons.md#practice-key)
 
+## What did the short form stand for?
+
+Expand a short form inside its sentence, then find where the apostrophe belongs. [Reader’s prompts](shortened-forms-prompts.md) · [Worked comparisons and key](shortened-forms-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
