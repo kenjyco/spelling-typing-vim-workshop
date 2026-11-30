@@ -76,6 +76,10 @@ Use a whole sentence to decide between words that sound alike. [Reader’s promp
 
 Expand a short form inside its sentence, then find where the apostrophe belongs. [Reader’s prompts](shortened-forms-prompts.md) · [Worked comparisons and key](shortened-forms-comparisons.md#practice-key)
 
+## Start with the base
+
+Compare what happens to the final letters of a base when the ending changes. [Reader’s prompts](changing-bases-prompts.md) · [Worked comparisons and key](changing-bases-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
