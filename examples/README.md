@@ -40,6 +40,10 @@ Try the [spoken lines](consonant-spellings-prompts.md), then compare the middle 
 
 Read a few [spoken prompts](vowel-teams-prompts.md). Use the [vowel-team comparisons and key](vowel-teams-comparisons.md) to explore what *clean* and *teeth* share and why *bread* sounds different.
 
+## Two gliding vowels
+
+Compare the vowels in *prowl* and *broil*, then use meaning to choose between *hour* and *our*. [Reader’s prompts](gliding-vowels-prompts.md) · [Worked examples and key](gliding-vowels-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
