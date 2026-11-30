@@ -88,6 +88,10 @@ Trace the base in *beautiful*, *finally* and *daily*, then use the sentence to e
 
 Try two endings on *child* and look at the letters that stay when *move* and *pay* take *ment*. [Reader’s prompts](building-related-meanings-prompts.md) · [Worked comparisons and key](building-related-meanings-comparisons.md#practice-key)
 
+## What stays in a word family?
+
+Compare *cloth*, *cloths* and *clothes*, then follow letters that stay visible when a vowel, consonant or stress changes. [Reader’s prompts](family-resemblances-prompts.md) · [Worked comparisons and key](family-resemblances-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
