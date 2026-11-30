@@ -68,6 +68,10 @@ Compare the two vowels in *above*, then listen to what changes when different sp
 
 Listen to the ends of *action*, *question* and *vision*. Compare the sounds with the letters that carry them. [Reader’s prompts](quiet-endings-prompts.md) · [Worked comparisons and key](quiet-endings-comparisons.md#practice-key)
 
+## One sound, several meanings
+
+Use a whole sentence to decide between words that sound alike. [Reader’s prompts](meaning-in-context-prompts.md) · [Worked comparisons and key](meaning-in-context-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
