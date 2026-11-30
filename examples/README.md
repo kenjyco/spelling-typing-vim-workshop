@@ -32,6 +32,10 @@ Use the [spoken lines](vowel-prompts.md) with blank paper. After saving the spel
 
 Listen for the sounds before the vowel in the [reader’s prompts](cluster-prompts.md). Compare the beginnings of *split*, *three* and *square* in the [worked examples and key](cluster-comparisons.md).
 
+## Consonant sounds written with several letters
+
+Try the [spoken lines](consonant-spellings-prompts.md), then compare the middle of *father* and *athlete* or the endings of *catch* and *much* in the [worked comparisons and key](consonant-spellings-comparisons.md).
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
