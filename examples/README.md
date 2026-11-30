@@ -44,6 +44,10 @@ Read a few [spoken prompts](vowel-teams-prompts.md). Use the [vowel-team compari
 
 Compare the vowels in *prowl* and *broil*, then use meaning to choose between *hour* and *our*. [Reader’s prompts](gliding-vowels-prompts.md) · [Worked examples and key](gliding-vowels-comparisons.md#practice-key)
 
+## Where to divide a written word
+
+Mark the first vowel in *baby* and *lemon*. Try a written division, then say the whole word. [Reader’s prompts](written-syllables-prompts.md) · [Worked examples and key](written-syllables-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
