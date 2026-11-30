@@ -48,6 +48,10 @@ Compare the vowels in *prowl* and *broil*, then use meaning to choose between *h
 
 Mark the first vowel in *baby* and *lemon*. Try a written division, then say the whole word. [Reader’s prompts](written-syllables-prompts.md) · [Worked examples and key](written-syllables-comparisons.md#practice-key)
 
+## Listen to the last syllable in table
+
+Compare *table*, *little* and *pickle* to hear a quiet final syllable and inspect the consonants that spell it. [Reader’s prompts](final-le-prompts.md) · [Worked examples and key](final-le-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
