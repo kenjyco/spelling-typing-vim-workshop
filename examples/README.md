@@ -52,6 +52,10 @@ Mark the first vowel in *baby* and *lemon*. Try a written division, then say the
 
 Compare *table*, *little* and *pickle* to hear a quiet final syllable and inspect the consonants that spell it. [Reader’s prompts](final-le-prompts.md) · [Worked examples and key](final-le-comparisons.md#practice-key)
 
+## What happens between two vowels?
+
+Trace the consonants in *monster*, *address* and *explode*, then check what each letter contributes. [Reader’s prompts](middle-consonants-prompts.md) · [Worked examples and key](middle-consonants-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
