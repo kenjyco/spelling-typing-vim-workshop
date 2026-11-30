@@ -28,6 +28,10 @@ Use the [reader’s prompts](plural-prompts.md) with the writing covered. Then o
 
 Use the [spoken lines](vowel-prompts.md) with blank paper. After saving the spelling, compare the strong and quiet beats in the [worked examples and untimed practice key](vowel-comparisons.md).
 
+## Consonants at the start of a word
+
+Listen for the sounds before the vowel in the [reader’s prompts](cluster-prompts.md). Compare the beginnings of *split*, *three* and *square* in the [worked examples and key](cluster-comparisons.md).
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
