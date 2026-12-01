@@ -116,6 +116,10 @@ Compare four spellings of a stressed r-colored vowel, a different sound in *farm
 
 Compare the silent *gh* in *taught*, the final /f/ in *enough* and the vowel change in *though*. [Reader’s prompts](reading-au-and-ou-prompts.md) · [Worked comparisons and key](reading-au-and-ou-comparisons.md#practice-key)
 
+## When do ei and eigh sound alike?
+
+Compare *weight* and *height*, locate the stressed beat, and practice words with more than one documented pronunciation. [Reader’s prompts](reading-ei-and-eigh-prompts.md) · [Worked comparisons and key](reading-ei-and-eigh-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
