@@ -92,6 +92,10 @@ Try two endings on *child* and look at the letters that stay when *move* and *pa
 
 Compare *cloth*, *cloths* and *clothes*, then follow letters that stay visible when a vowel, consonant or stress changes. [Reader’s prompts](family-resemblances-prompts.md) · [Worked comparisons and key](family-resemblances-comparisons.md#practice-key)
 
+## Where do the two words meet?
+
+Join familiar words, keep letters at the boundary and decide how to write a plural or a recognized spacing variant. [Reader’s prompts](joining-words-prompts.md) · [Worked comparisons and key](joining-words-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
