@@ -104,6 +104,10 @@ Keep the base visible while comparing reversal, opposition, error, repetition an
 
 Compare beginnings that refer to time, position or excess, then check what the whole word means in its sentence. [Reader’s prompts](beginnings-in-context-prompts.md) · [Worked comparisons and key](beginnings-in-context-comparisons.md#practice-key)
 
+## How do you write the name of the role?
+
+Compare doubled consonants, weak endings and word families in names for people, roles and a female animal. [Reader’s prompts](names-for-roles-prompts.md) · [Worked comparisons and key](names-for-roles-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
