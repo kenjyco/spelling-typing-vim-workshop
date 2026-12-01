@@ -112,6 +112,10 @@ Compare doubled consonants, weak endings and word families in names for people, 
 
 Compare four spellings of a stressed r-colored vowel, a different sound in *farm* and a weak beat in *herself*. [Reader’s prompts](vowels-with-r-prompts.md) · [Worked comparisons and key](vowels-with-r-comparisons.md#practice-key)
 
+## What happens to gh?
+
+Compare the silent *gh* in *taught*, the final /f/ in *enough* and the vowel change in *though*. [Reader’s prompts](reading-au-and-ou-prompts.md) · [Worked comparisons and key](reading-au-and-ou-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
