@@ -96,6 +96,10 @@ Compare *cloth*, *cloths* and *clothes*, then follow letters that stay visible w
 
 Join familiar words, keep letters at the boundary and decide how to write a plural or a recognized spacing variant. [Reader’s prompts](joining-words-prompts.md) · [Worked comparisons and key](joining-words-comparisons.md#practice-key)
 
+## What changes at the front?
+
+Keep the base visible while comparing reversal, opposition, error, repetition and return. [Reader’s prompts](prefix-and-base-prompts.md) · [Worked comparisons and key](prefix-and-base-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
