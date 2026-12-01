@@ -100,6 +100,10 @@ Join familiar words, keep letters at the boundary and decide how to write a plur
 
 Keep the base visible while comparing reversal, opposition, error, repetition and return. [Reader’s prompts](prefix-and-base-prompts.md) · [Worked comparisons and key](prefix-and-base-comparisons.md#practice-key)
 
+## What does the beginning tell you?
+
+Compare beginnings that refer to time, position or excess, then check what the whole word means in its sentence. [Reader’s prompts](beginnings-in-context-prompts.md) · [Worked comparisons and key](beginnings-in-context-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
