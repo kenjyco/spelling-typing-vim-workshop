@@ -108,6 +108,10 @@ Compare beginnings that refer to time, position or excess, then check what the w
 
 Compare doubled consonants, weak endings and word families in names for people, roles and a female animal. [Reader’s prompts](names-for-roles-prompts.md) · [Worked comparisons and key](names-for-roles-comparisons.md#practice-key)
 
+## Which letters spell the vowel before a consonant?
+
+Compare four spellings of a stressed r-colored vowel, a different sound in *farm* and a weak beat in *herself*. [Reader’s prompts](vowels-with-r-prompts.md) · [Worked comparisons and key](vowels-with-r-comparisons.md#practice-key)
+
 ## Physical typing and measurement
 
 Try the three untimed US QWERTY drills on the [typing practice sheet](typing-practice.md).
