@@ -9,6 +9,8 @@ The workshop has three learning paths. Start with whichever you want to practice
   - [Hear the Beginning](teaching/spelling/hear-the-beginning.md) — Listen to sounds in order.
   - [Make It More Than One](teaching/spelling/make-it-more-than-one.md) — Build a plural from the name for one.
   - [Picture the Sentence](teaching/spelling/picture-the-sentence.md) — Use a scene to choose a written word.
+  - [Which Sound Does oo Make?](teaching/spelling/which-sound-does-oo-make.md) — Listen for the vowel inside a word.
+  - [Hear the Quiet Beat](teaching/spelling/hear-the-quiet-beat.md) — Find the beat that carries the stress.
 - **Typing** — Learn comfortable reaches on a physical US QWERTY keyboard and
   build accuracy and fluency.
 - **Vim** — Learn to move, edit, and recover from mistakes in real Vim.
