@@ -11,6 +11,9 @@ The workshop has three learning paths. Start with whichever you want to practice
   - [Picture the Sentence](teaching/spelling/picture-the-sentence.md) — Use a scene to choose a written word.
   - [Which Sound Does oo Make?](teaching/spelling/which-sound-does-oo-make.md) — Listen for the vowel inside a word.
   - [Hear the Quiet Beat](teaching/spelling/hear-the-quiet-beat.md) — Find the beat that carries the stress.
+  - [What Changes Before ed?](teaching/spelling/what-changes-before-ed.md) — Inspect a base before writing its past form.
+  - [What Does the Prefix Mean?](teaching/spelling/what-does-the-prefix-mean.md) — Use the whole word to understand its beginning.
+  - [When Words Join](teaching/spelling/when-words-join.md) — Find where two familiar words meet.
 - **Typing** — Learn comfortable reaches on a physical US QWERTY keyboard and
   build accuracy and fluency.
 - **Vim** — Learn to move, edit, and recover from mistakes in real Vim.
