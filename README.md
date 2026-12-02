@@ -14,6 +14,8 @@ The workshop has three learning paths. Start with whichever you want to practice
   - [What Changes Before ed?](teaching/spelling/what-changes-before-ed.md) — Inspect a base before writing its past form.
   - [What Does the Prefix Mean?](teaching/spelling/what-does-the-prefix-mean.md) — Use the whole word to understand its beginning.
   - [When Words Join](teaching/spelling/when-words-join.md) — Find where two familiar words meet.
+  - [What Does the Apostrophe Replace?](teaching/spelling/what-does-the-apostrophe-replace.md) — Use the sentence to decide what a mark means.
+  - [Let a Relative Help](teaching/spelling/let-a-relative-help.md) — Listen for a spelling clue in a related word.
 - **Typing** — Learn comfortable reaches on a physical US QWERTY keyboard and
   build accuracy and fluency.
 - **Vim** — Learn to move, edit, and recover from mistakes in real Vim.
