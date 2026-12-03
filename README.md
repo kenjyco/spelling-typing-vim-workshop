@@ -17,7 +17,7 @@ The workshop has three learning paths. Start with whichever you want to practice
   - [What Does the Apostrophe Replace?](teaching/spelling/what-does-the-apostrophe-replace.md) — Use the sentence to decide what a mark means.
   - [Let a Relative Help](teaching/spelling/let-a-relative-help.md) — Listen for a spelling clue in a related word.
 - **Typing** — Learn comfortable reaches on a physical US QWERTY keyboard and
-  build accuracy and fluency.
+  build accuracy and fluency. [Open the local typing workshop](typing/README.md).
 - **Vim** — Learn to move, edit, and recover from mistakes in real Vim.
 
 The workshop is designed for short visits, with time to revisit an explanation,
