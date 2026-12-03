@@ -1,0 +1,26 @@
+{
+  "name": "vim-field-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5185 --strictPort",
+    "build": "svelte-check --tsconfig ./tsconfig.json && vite build",
+    "test": "node --test test/*.test.ts",
+    "test:browser": "playwright test",
+    "test:vim": "node --test test/reference.vim.ts"
+  },
+  "dependencies": {
+    "svelte": "5.57.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@sveltejs/vite-plugin-svelte": "6.2.4",
+    "svelte-check": "4.3.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  }
+}
