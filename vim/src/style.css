@@ -1,0 +1,130 @@
+/* Kenjyco v2.1 interface candidates. The buffer uses the kit's dark roles. */
+:root {
+  --sans: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --page: #F3F7FA;
+  --surface: #FFFFFF;
+  --soft: #EAF1F5;
+  --ink: #152D3B;
+  --muted: #4B6272;
+  --divider: #D2DEE6;
+  --border: #6F8594;
+  --action: #075F99;
+  --hover: #064C7A;
+  --selected: #E0F0FA;
+  --navy: #0D1B25;
+  --dark-surface: #132B39;
+  --dark-soft: #1C3746;
+  --dark-ink: #ECF3F7;
+  --dark-muted: #B4C6D0;
+  --dark-action: #87CEFA;
+  --dark-selected: #1B435C;
+  --success: #166B3B;
+  font: 100%/1.55 var(--sans);
+  color: var(--ink);
+  background: var(--page);
+  color-scheme: light;
+  font-synthesis: none;
+}
+* { box-sizing: border-box }
+body { margin: 0 }
+button, select, input { font: inherit; color: inherit }
+button, select, summary { cursor: pointer }
+button, select { min-height: 44px; max-width: 100% }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 3px }
+::selection { background: var(--selected); color: var(--ink) }
+header {
+  padding: 12px max(clamp(16px,4vw,48px), calc((100vw - 1100px)/2));
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center; min-height: 64px;
+  background: var(--navy); color: var(--dark-ink); font-weight: 650; font-size: 1.125rem;
+}
+.header-path { font-weight: 400; color: var(--dark-muted) }
+main {
+  display: grid; grid-template-columns: minmax(195px,252px) minmax(0,1fr);
+  gap: clamp(24px,5vw,64px); max-width: 1196px; margin: auto;
+  padding: clamp(24px,4vw,48px) clamp(16px,4vw,48px);
+}
+aside { border-right: 1px solid var(--divider); padding-right: 24px }
+aside, article { min-width: 0 }
+.overline, small, label, .fine, .readout { color: var(--muted) }
+.overline, small { font-size: .9375rem; font-weight: 600 }
+.overline span { margin: 0 .35em }
+h1, h2 { font: 650 clamp(2rem,4vw,2.5rem)/1.15 var(--sans); letter-spacing: -.025em; margin: .5rem 0 .85rem }
+h1 { font-size: clamp(1.5rem,3vw,1.875rem) }
+aside label { display: block; font-weight: 600 }
+select { margin: .4rem 0 .875rem; width: 100%; padding: .55rem .7rem; background: var(--surface); border: 1px solid var(--border); border-radius: .375rem; text-overflow: ellipsis }
+nav button, .next button, footer > button { border: 0; background: transparent; text-align: left }
+nav button {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: .5rem .75rem; width: 100%; border-left: 3px solid transparent; border-radius: .375rem;
+}
+nav button:hover { background: var(--soft) }
+nav button[aria-current] { background: var(--selected); border-color: var(--action); font-weight: 600 }
+.next { border-top: 1px solid var(--divider); margin-top: 24px; padding-top: 16px }
+.next button, footer > button { display: block; padding: 4px 0; color: var(--action); text-decoration: underline; text-underline-offset: 3px }
+.goal { font-size: 1.125rem; line-height: 1.55; max-width: 65ch; margin: 0 0 1.25rem }
+.steps { padding-left: 24px }
+.done { color: var(--success) }
+.terminal { background: #0B202C; color: var(--dark-ink); border-radius: .625rem; overflow: hidden; border: 1px solid var(--dark-surface) }
+.bar, .status {
+  padding: 10px 16px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 14px;
+  font: .9rem/1.5 var(--mono); background: var(--dark-surface);
+}
+.bar { color: var(--dark-muted); border-bottom: 1px solid #315060 }
+.bar span, .status > span { margin-left: auto }
+.field { position: relative; padding: 15px 0; min-height: 190px; overflow-x: auto; cursor: text }
+/* The ring belongs to the stationary panel even when the buffer scrolls sideways. */
+.terminal:has(.field:focus) { outline: 3px solid var(--action); outline-offset: 3px }
+.field:focus { outline: 0 }
+.row { min-width: max-content; min-height: 32px; padding: 0 16px; display: flex; align-items: center }
+.row code { white-space: pre; font: 1.125rem/1.55 var(--mono) }
+.current { background: var(--dark-soft) }
+.whole, .sel { background: var(--dark-selected) }
+.whole { box-shadow: inset 3px 0 var(--dark-action) }
+.sel { text-decoration: underline; text-decoration-color: var(--dark-action); text-underline-offset: .15em }
+.cursor { background: var(--dark-action); color: #092638 }
+.cursor.gap { background: transparent; color: inherit; box-shadow: inset 2px 0 var(--dark-action) }
+.gutter { font: .875rem var(--mono); min-width: 3ch; color: var(--dark-muted) }
+.status { background: var(--dark-soft) }
+.status strong { color: var(--dark-action) }
+.status code { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0 }
+.readout, .fine { font-size: .9375rem; line-height: 1.55 }
+.controls { margin-top: 14px; align-items: center; display: flex; flex-wrap: wrap; gap: 8px }
+button {
+  background: var(--surface); border: 1px solid var(--border); color: var(--ink);
+  border-radius: .375rem; padding: .55rem .85rem;
+}
+button:hover { background: var(--soft) }
+.primary { background: var(--action); color: white; border-color: var(--action); font-weight: 600 }
+.primary:hover { background: var(--hover) }
+.hint { margin-top: 14px; padding: 14px; background: var(--selected); border-left: 3px solid var(--action) }
+.journal { border-block: 1px solid var(--divider); margin-top: 1.25rem; padding: 1rem 0; display: flex; flex-wrap: wrap; gap: .75rem clamp(15px,4vw,48px) }
+.journal b { display: block; font: 600 1.375rem/1.4 var(--mono); margin-top: .25rem }
+details { margin-top: 1rem }
+summary { font-weight: 600; padding: .5rem 0 }
+.keys, code, pre, kbd { font-family: var(--mono); font-variant-ligatures: none }
+article { overflow-wrap: anywhere }
+pre { white-space: pre-wrap }
+input { accent-color: var(--action) }
+.timing { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px }
+.clock { font: .9375rem var(--mono); font-variant-numeric: tabular-nums }
+footer { margin-top: 1.5rem }
+@media (max-width: 720px) {
+  main { grid-template-columns: minmax(0,1fr); gap: 24px }
+  aside { border: 0; padding: 0 }
+  h1 br { display: none }
+  nav { display: flex; overflow-x: auto; gap: 4px; padding: 6px }
+  nav button { width: auto; flex: 0 0 auto; max-width: 100% }
+  .next { margin-top: 8px; padding-top: 8px }
+  .next button { display: inline; margin-left: 8px }
+  .header-path { display: none }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.readout.complete { color: var(--success); font-weight: 650 }
+.sequence, .replay { font-family: var(--mono); font-variant-ligatures: none }
+.sequence { overflow-wrap: anywhere }
+.replay { background: var(--soft); padding: .75rem 1rem; border-radius: .375rem; overflow-x: auto }
+
+.saved-attempt { margin-block: .75rem; padding: 1rem; border: 1px solid var(--divider); border-radius: .375rem; background: var(--surface) }
+.saved-attempt h3, .saved-attempt p { margin: 0 0 .5rem }
+.saved-attempt details { margin-top: .5rem }

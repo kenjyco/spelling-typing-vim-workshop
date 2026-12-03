@@ -18,7 +18,7 @@ The workshop has three learning paths. Start with whichever you want to practice
   - [Let a Relative Help](teaching/spelling/let-a-relative-help.md) — Listen for a spelling clue in a related word.
 - **Typing** — Learn comfortable reaches on a physical US QWERTY keyboard and
   build accuracy and fluency. [Open the local typing workshop](typing/README.md).
-- **Vim** — Learn to move, edit, and recover from mistakes in real Vim.
+- **Vim** — Learn to move, edit, and recover from mistakes in real Vim. [Open the local Vim workshop](vim/README.md).
 
 The workshop is designed for short visits, with time to revisit an explanation,
 try again, or stop and come back. Spelling practice is untimed. A parent
